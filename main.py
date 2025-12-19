@@ -23,9 +23,8 @@ def main():
     book_text: str = get_book_text(rel_path)
     chars_count: dict[str, int] = count_chars(book_text)
     print("----------- Word Count ----------")
-    # TODO: remove this after course
-    print("Found 75767 total words")
-    print(f"But actually, found {count_words(book_text)} total words")
+    # print("Found 75767 total words")
+    print(f"Found {count_words(book_text)} total words")
     print("--------- Character Count -------")
     # print("Count of all characters:", chars_count)
 
